@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "dump_version": "dump-2026-11-24.210413Z",
-  "previous_version": "dump-2026-11-17.210420Z",
-  "since": "2026-08-19",
-  "generated_at": "2026-11-25T22:08:27+00:00",
+  "dump_version": "dump-2026-12-01.210431Z",
+  "previous_version": "dump-2026-11-24.210413Z",
+  "since": "2026-08-26",
+  "generated_at": "2026-12-03T15:37:08+00:00",
   "archive": {
     "name": "bgm_extracted.zip",
-    "sha256": "a86070d978987d50f833db019a0ab43a935639162e8a92e4f5b01dcc2d976050",
-    "size": 430296
+    "sha256": "62e44d3c7ce79caaf666f53038701a48c162bb480eaaf4a37c4e7fa3a253ba4f",
+    "size": 448312
   },
   "source": {
-    "name": "dump-2026-11-24.210413Z.zip",
-    "url": "https://github.com/bangumi/Archive/releases/download/archive/dump-2026-11-24.210413Z.zip",
-    "sha256": "e42c5d06186db4f793f3aab098400772310eed16add70f2191b407af75255d3f",
-    "size": 461612891
+    "name": "dump-2026-12-01.210431Z.zip",
+    "url": "https://github.com/bangumi/Archive/releases/download/archive/dump-2026-12-01.210431Z.zip",
+    "sha256": "cd6ba0de0589d6362e48ac28dca825f929911abab59e65aeb610d333ed589483",
+    "size": 463863796
   },
   "counts": {
-    "anime_profile.tsv": 361,
-    "anime_info.tsv": 361,
-    "anime_source.tsv": 361,
-    "anime_tag.tsv": 903,
-    "pool_info.tsv": 2589
+    "anime_profile.tsv": 376,
+    "anime_info.tsv": 376,
+    "anime_source.tsv": 376,
+    "anime_tag.tsv": 935,
+    "pool_info.tsv": 2771
   }
 }
